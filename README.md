@@ -1,50 +1,39 @@
-# Keep Hat & Glasses — GTA VI
+# Keep Hat & Glasses (GTA VI)
 
 ![Keep Hat & Glasses](assets/cover.jpg)
 
-A lightweight, zero-dependency C++20 ASI plugin for **GTA VI (PC / Build 1.0.2.1 · VODKA / Larp / VISE)** that prevents your character's hats, caps, and glasses from being knocked off on damage, falls, or melee hits.
+Simple mod for **GTA VI (build 1.0.2.1 · VODKA / VISE)** that stops your character's hat, cap, or glasses from flying off when you get hit, fall, or get into a fight.
 
----
-
-## Features / Возможности
-
-**English:**
-- Prevents **hats & caps** from being knocked off during melee fights, falls, and damage
-- Prevents **glasses & shades** from being knocked off on impact or ragdoll
-- **Player-only** — NPCs still lose hats/glasses normally
-- Story **cutscenes** are allowed to manage accessories cleanly (configurable)
-- Zero external runtime dependencies (`/MT` static CRT)
-
-**Русский:**
-- **Кепки и шляпы** больше не слетают от ударов, падений и драки
-- **Очки** больше не сбиваются при уроне и рэгдолле
-- Работает **только на игрока** (у NPC всё остаётся по-ванильному)
-- В сюжетных **катсценах** игра может управлять аксессуарами как обычно (настраивается)
-- Без внешних зависимостей (статическая сборка `/MT`)
-
-## Screenshot
+Works only for the player — NPCs still lose their hats normally. Cutscenes aren't affected, so everything looks normal during story scenes.
 
 ![In-game melee fight](assets/screenshot.jpg)
 
-## Installation / Установка
+## Installation
 
 1. Download the latest archive from [Releases](../../releases).
-2. Extract `keep_hat_glasses.asi` and `keep_hat_glasses.toml` into your VODKA / larp `mods\` folder (usually `%LOCALAPPDATA%\VODKA\mods\`).
-3. Edit `keep_hat_glasses.toml` if you want to customize options, then launch GTA VI.
+2. Drop `keep_hat_glasses.asi` and `keep_hat_glasses.toml` into your VODKA / larp `mods\` folder (usually `%LOCALAPPDATA%\VODKA\mods\`).
+3. Launch the game.
 
-## Configuration (`keep_hat_glasses.toml`)
+You can turn hat or glasses protection on/off in `keep_hat_glasses.toml`.
 
-```toml
-enabled = true
-keep_hat = true
-keep_glasses = true
-allow_removal_in_cutscenes = true
-debug_log = false
-```
+---
 
-## Building from Source
+## Описание (RU)
 
-Requires Visual Studio 2022 Build Tools (x64 MSVC):
+Простой мод для **GTA VI (билд 1.0.2.1 · VODKA / VISE)**, с которым кепки, шляпы и очки больше не слетают с персонажа в драках, при падениях и от ударов.
+
+Работает только на игрока — у NPC всё остаётся как в оригинале. В катсценах игра по-прежнему сама управляет аксессуарами, так что ничего не ломается.
+
+**Установка:**
+1. Скачайте последний архив из раздела [Releases](../../releases).
+2. Закиньте `keep_hat_glasses.asi` и `keep_hat_glasses.toml` в папку `mods\` лаунчера VODKA / larp (обычно `%LOCALAPPDATA%\VODKA\mods\`).
+3. Запускайте игру.
+
+В `keep_hat_glasses.toml` можно отдельно включить или выключить защиту для шапок и очков.
+
+## Build from source
+
+Requires Visual Studio 2022 Build Tools (x64):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\build.ps1
@@ -52,4 +41,4 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+[MIT](LICENSE)
