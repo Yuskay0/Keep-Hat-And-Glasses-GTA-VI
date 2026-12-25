@@ -1,0 +1,33 @@
+name: Build Keep Hat & Glasses
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup MSVC x64
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Build keep_hat_glasses.asi
+        shell: cmd
+        run: |
+          mkdir dist
+          cl.exe /nologo /O2 /MT /std:c++20 /W4 /WX- /LD /EHsc src\keep_hat_glasses.cpp /Fodist\keep_hat_glasses.obj /Fedist\keep_hat_glasses.asi /link /DLL user32.lib psapi.lib kernel32.lib
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: keep_hat_glasses-win-x64
+          path: |
+            dist/keep_hat_glasses.asi
+            keep_hat_glasses.toml
