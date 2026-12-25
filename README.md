@@ -28,7 +28,7 @@ A lightweight, zero-dependency C++20 ASI plugin for **GTA VI (PC / Build 1.0.2.1
 
 ## Installation / Установка
 
-1. Download the latest archive from [Releases](../../releases) (`KeepHatAndGlasses_GTA6_v1.0.0.zip`).
+1. Download the latest archive from [Releases](../../releases).
 2. Extract `keep_hat_glasses.asi` and `keep_hat_glasses.toml` into your VODKA / larp `mods\` folder (usually `%LOCALAPPDATA%\VODKA\mods\`).
 3. Edit `keep_hat_glasses.toml` if you want to customize options, then launch GTA VI.
 
