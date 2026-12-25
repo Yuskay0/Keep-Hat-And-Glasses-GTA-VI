@@ -1,0 +1,16 @@
+# Keep Hat & Glasses — GTA VI (Build 1.0.2.1)
+# Drop keep_hat_glasses.asi and keep_hat_glasses.toml into VODKA/mods/
+
+enabled = true
+
+# Prevent hats / caps from being knocked off on damage, falls, or melee hits
+keep_hat = true
+
+# Prevent glasses / eyewear from being knocked off on damage, falls, or melee hits
+keep_glasses = true
+
+# Allow story cutscenes to manage accessories normally so facial animations stay clean
+allow_removal_in_cutscenes = true
+
+# Write diagnostic events to keep_hat_glasses.log
+debug_log = false
